@@ -175,9 +175,21 @@ cargo build --release --target x86_64-pc-windows-gnu
 
 ## Credits
 
-This started with [ram-altman](https://github.com/IainKay/ram-altman) by Iain Kay (public domain). That's the original bash script, and the original bit is his. It reads `/proc/meminfo`, so it only runs on Linux, and I wanted it on my Mac. I rewrote it from scratch in Rust and kept adding to it. Big Dale took over the letters, the letters started picking on idle CPU cores and GPUs too, and after that it picked up Windows support.
+This started with [ram-altman](https://github.com/IainKay/ram-altman) by Iain Kay (public domain). That's the original bash script, and the original bit is his. It reads `/proc/meminfo`, so it only runs on Linux, and I wanted it on my Mac. I rewrote it from scratch in Rust and kept adding to it. Big Dale took over the letters, the letters started picking on idle CPU cores and GPUs too, and after that it picked up Windows support. Windows users don't need Rust to try it either, because each [release](https://github.com/Dominic-Ferri/memory-lane/releases) has a zip with both `.exe` files.
 
-Big Dale is a fictional character. Any resemblance to a real washed-up relief pitcher is a coincidence he'd be flattered by.
+I didn't write all of it myself. It's built on these Rust crates:
+
+- [clap](https://crates.io/crates/clap) for the commands
+- [lettre](https://crates.io/crates/lettre) for sending mail over SMTP
+- [chrono](https://crates.io/crates/chrono) for dates and the one-letter-a-day rule
+- [serde](https://crates.io/crates/serde) and [serde_json](https://crates.io/crates/serde_json) for the state file
+- [rand](https://crates.io/crates/rand) for picking which joke comes next
+- [dirs](https://crates.io/crates/dirs) for finding the state folder on each OS
+- [anyhow](https://crates.io/crates/anyhow) for error messages
+- [libc](https://crates.io/crates/libc) for the CPU load average on macOS and Linux
+- [windows-sys](https://crates.io/crates/windows-sys) for reading memory, CPU and processes on Windows
+
+Big Dale is a fictional character. Any resemblance to a real hard-throwing lefty who sprinted in from the bullpen, or to anybody who narrated his own audiobook from a Jet Ski, is a coincidence he'd be flattered by.
 
 ## License
 
