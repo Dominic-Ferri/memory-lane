@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Big Dale's letter arc</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper:   #f5f5f5;
+      --color-ink:     #2d3142;
+      --color-muted:   #4f5d75;
+      --color-accent:  #bf4520;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace;
+    }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink); min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1200px; width: 100%; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400; letter-spacing: -0.02em; line-height: 1.15; color: var(--color-ink); margin-bottom: 1.5rem; }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Timeline · Big Dale</p>
+    <h1>Big Dale's career arc</h1>
+
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 288" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="letter-arc-title letter-arc-desc">
+        <title id="letter-arc-title">Big Dale's career arc</title>
+        <desc id="letter-arc-desc">Timeline of the four letter stages by letters sent: rookie for letters 1 to 7, comeback tour for 8 to 21, bitter veteran for 22 to 60, and formal legal notices from letter 61 on.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+        <!-- Scale: x = 80 + (letter - 1) * 10 -->
+        <!-- Baseline -->
+        <line x1="60" y1="148" x2="908" y2="148" stroke="#bfc0c0" stroke-width="1" marker-end="url(#arrow)"/>
+
+        <!-- Stage bands -->
+        <rect x="80" y="145" width="70" height="6" fill="rgba(45,49,66,0.18)"/>
+        <rect x="150" y="145" width="140" height="6" fill="rgba(45,49,66,0.32)"/>
+        <rect x="290" y="145" width="390" height="6" fill="rgba(45,49,66,0.50)"/>
+        <rect x="680" y="145" width="216" height="6" fill="#bf4520"/>
+
+        <!-- Drops -->
+        <line x1="80" y1="104" x2="80" y2="144" stroke="#bfc0c0" stroke-width="1"/>
+        <line x1="150" y1="152" x2="150" y2="184" stroke="#bfc0c0" stroke-width="1"/>
+        <line x1="290" y1="104" x2="290" y2="144" stroke="#bfc0c0" stroke-width="1"/>
+        <line x1="680" y1="152" x2="680" y2="184" stroke="#bfc0c0" stroke-width="1"/>
+
+        <!-- Events -->
+        <circle cx="80" cy="148" r="4" fill="#2d3142"/>
+        <circle cx="150" cy="148" r="4" fill="#2d3142"/>
+        <circle cx="290" cy="148" r="4" fill="#2d3142"/>
+        <circle cx="680" cy="148" r="6" fill="#bf4520"/>
+
+        <!-- Labels: above -->
+        <text x="80" y="64" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">LETTERS 1–7</text>
+        <text x="80" y="80" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Rookie season</text>
+        <text x="80" y="94" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">Free Agent, Memory Division</text>
+
+        <text x="290" y="64" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">LETTERS 22–60</text>
+        <text x="290" y="80" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Bitter veteran</text>
+        <text x="290" y="94" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">Veteran Presence</text>
+
+        <!-- Labels: below -->
+        <text x="150" y="200" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">LETTERS 8–21</text>
+        <text x="150" y="216" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Comeback tour</text>
+        <text x="150" y="230" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">Comeback Player of the Year</text>
+        <text x="150" y="243" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">(Self-Nominated)</text>
+
+        <text x="680" y="200" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.14em">LETTER 61 ON</text>
+        <text x="680" y="216" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif">Formal legal notices</text>
+        <text x="680" y="230" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">Founder, President and Sole</text>
+        <text x="680" y="243" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">Employee, Big Dale's Memory</text>
+        <text x="680" y="256" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace">Recovery LLC</text>
+
+        <!-- Axis title -->
+        <text x="908" y="172" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end" letter-spacing="0.14em">LETTERS SENT</text>
+
+        <!-- Callout -->
+        <text x="520" y="72" fill="#4f5d75" font-size="16" font-style="italic" font-family="'Instrument Serif', serif">About one letter in twenty skips the letter</text>
+        <text x="520" y="92" fill="#4f5d75" font-size="16" font-style="italic" font-family="'Instrument Serif', serif">and shows up as a box score or scouting report.</text>
+      </svg>
+    </div>
+  </div>
+</body>
+</html>

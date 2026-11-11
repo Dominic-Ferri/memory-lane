@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 960 768" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="run-flow-title run-flow-desc" id="run-flow-root">
+        <title id="run-flow-title">What one memory-lane run does</title>
+        <desc id="run-flow-desc">Flowchart of memory-lane run: take the lock, sample and log RAM, CPU and GPU, then send a letter only if free RAM is over the threshold and none went out today, and save state only after the email is sent.</desc>
+        <defs>
+      <style>@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500;600&amp;family=Noto+Serif:ital@0;1&amp;family=Noto+Sans+KR:wght@400;500;600&amp;family=Noto+Serif+KR:wght@400&amp;family=Noto+Sans+TC:wght@400;500;600&amp;family=Noto+Serif+TC:wght@400&amp;display=swap');
+      #run-flow-root { --color-paper:   #f5f5f5;
+      --color-ink:     #2d3142;
+      --color-muted:   #4f5d75;
+      --color-accent:  #bf4520;
+      --font-sans:     'Geist', system-ui, sans-serif;
+      --font-serif:    'Instrument Serif', serif;
+      --font-mono:     'Geist Mono', ui-monospace, monospace; }
+      #run-flow-root { font-family: var(--font-sans); color: var(--color-ink); }
+      #run-flow-root .diagram-container { width: 100%; overflow-x: auto; }
+      @media print {
+#run-flow-root .diagram-container { overflow-x: visible; }
+}</style>
+          <marker id="run-flow-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="run-flow-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="run-flow-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+        </defs>
+
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+
+        <!-- Arrows first -->
+        <line x1="380" y1="80" x2="380" y2="112" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="380" y1="176" x2="380" y2="204" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="380" y1="256" x2="380" y2="284" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="380" y1="348" x2="380" y2="376" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="380" y1="440" x2="380" y2="468" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="380" y1="520" x2="380" y2="548" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="380" y1="612" x2="380" y2="640" stroke="#bf4520" stroke-width="1.4" marker-end="url(#run-flow-arrow-accent)"/>
+        <!-- exits -->
+        <path d="M 480,144 H 722 Q 730,144 730,152 V 276" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="480" y1="316" x2="620" y2="316" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <path d="M 480,408 H 722 Q 730,408 730,400 V 356" fill="none" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+        <line x1="480" y1="580" x2="620" y2="580" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#run-flow-arrow)"/>
+
+        <!-- Arrow labels -->
+        <rect x="388" y="184" width="28" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="402" y="193" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">YES</text>
+        <rect x="388" y="356" width="28" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="402" y="365" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">YES</text>
+        <rect x="388" y="448" width="24" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="400" y="457" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+        <rect x="388" y="620" width="28" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="402" y="629" fill="#bf4520" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">YES</text>
+        <rect x="540" y="124" width="24" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="552" y="133" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+        <rect x="538" y="296" width="24" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="550" y="305" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+        <rect x="536" y="388" width="28" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="550" y="397" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">YES</text>
+        <rect x="538" y="560" width="24" height="12" rx="2" fill="#f5f5f5"/>
+        <text x="550" y="569" fill="#5a6580" font-size="8" font-family="'Geist Mono', monospace" text-anchor="middle" letter-spacing="0.12em">NO</text>
+
+        <!-- Start -->
+        <rect x="290" y="32" width="180" height="48" rx="20" fill="#f5f5f5"/>
+        <rect x="290" y="32" width="180" height="48" rx="20" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <text x="380" y="54" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">memory-lane run</text>
+        <text x="380" y="69" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">every 5 minutes</text>
+
+        <!-- Lock -->
+        <polygon points="380,112 480,144 380,176 280,144" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="380" y="141" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Is the run lock</text>
+        <text x="380" y="155" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">free?</text>
+
+        <!-- Sample -->
+        <rect x="280" y="204" width="200" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="380" y="226" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Sample RAM, CPU, GPU</text>
+        <text x="380" y="242" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">add a row to usage.csv</text>
+
+        <!-- Threshold -->
+        <polygon points="380,284 480,316 380,348 280,316" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="380" y="313" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Free RAM over</text>
+        <text x="380" y="327" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">the threshold?</text>
+
+        <!-- Sent today -->
+        <polygon points="380,376 480,408 380,440 280,408" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="380" y="405" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Letter already</text>
+        <text x="380" y="419" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">sent today?</text>
+
+        <!-- Compose -->
+        <rect x="280" y="468" width="200" height="52" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="380" y="490" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Write today's letter</text>
+        <text x="380" y="506" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">stage = letters sent + 1</text>
+
+        <!-- Send -->
+        <polygon points="380,548 480,580 380,612 280,580" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="380" y="577" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Did the email</text>
+        <text x="380" y="591" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">go out?</text>
+
+        <!-- Save (focal end) -->
+        <rect x="280" y="640" width="200" height="56" rx="20" fill="#f5f5f5"/>
+        <rect x="280" y="640" width="200" height="56" rx="20" fill="#bf4520" stroke="#bf4520" stroke-width="1" fill-opacity="0.08"/>
+        <text x="380" y="664" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Save state</text>
+        <text x="380" y="680" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">count + 1 · last sent = today</text>
+
+        <!-- Exit, send nothing -->
+        <rect x="620" y="276" width="220" height="80" rx="20" fill="#f5f5f5"/>
+        <rect x="620" y="276" width="220" height="80" rx="20" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <text x="730" y="312" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Exit quietly</text>
+        <text x="730" y="328" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">nothing sent, nothing counted</text>
+
+        <!-- Error -->
+        <rect x="620" y="552" width="220" height="56" rx="20" fill="#f5f5f5"/>
+        <rect x="620" y="552" width="220" height="56" rx="20" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <text x="730" y="576" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', sans-serif" text-anchor="middle">Stop with an error</text>
+        <text x="730" y="592" fill="#4f5d75" font-size="9" font-family="'Geist Mono', monospace" text-anchor="middle">retried on the next run</text>
+
+        <!-- Callouts -->
+        <text x="40" y="404" fill="#4f5d75" font-size="16" font-style="italic" font-family="'Instrument Serif', serif">One letter a day, max.</text>
+        <text x="40" y="660" fill="#4f5d75" font-size="16" font-style="italic" font-family="'Instrument Serif', serif">Nothing counts until</text>
+        <text x="40" y="680" fill="#4f5d75" font-size="16" font-style="italic" font-family="'Instrument Serif', serif">the email goes out.</text>
+
+        <!-- Legend -->
+        <line x1="40" y1="716" x2="920" y2="716" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.10"/>
+        <text x="40" y="732" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND · SHAPE CARRIES TYPE</text>
+        <rect x="40" y="744" width="24" height="12" rx="6" fill="#2d3142" stroke="#2d3142" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.30"/>
+        <text x="72" y="754" fill="#4f5d75" font-size="9" font-family="'Geist', sans-serif">Start / end</text>
+        <rect x="200" y="744" width="24" height="12" rx="2" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="232" y="754" fill="#4f5d75" font-size="9" font-family="'Geist', sans-serif">Step</text>
+        <polygon points="340,750 352,744 364,750 352,756" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+        <text x="372" y="754" fill="#4f5d75" font-size="9" font-family="'Geist', sans-serif">Decision</text>
+        <line x1="480" y1="750" x2="508" y2="750" stroke="#bf4520" stroke-width="1.4" marker-end="url(#run-flow-arrow-accent)"/>
+        <text x="516" y="754" fill="#4f5d75" font-size="9" font-family="'Geist', sans-serif">The send that counts</text>
+      </svg>
